@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:400,700|Yeseva+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>IC "Repair Design Project"</title>
+</head>
+
+<body>
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="projects__wrapper">
+                <!-- Вкладки навигации -->
+                <nav class="pr__info-tab">
+                    <span class="title pr__tab" data-index="0">Rostov-on-Don, Admiral</span>
+                    <span class="title pr__tab" data-index="1">Sochi Thieves</span>
+                    <span class="title pr__tab" data-index="2">Rostov-on-Don Patriotic</span>
+                </nav>
+
+                <!-- Контент слайда -->
+                <div class="projects__item">
+                    <div class="projects__item-left">
+                        <h2 class="title projects__title">Completed<br>projects</h2>
+                        <p class="text projects__text">
+                            Only a small part of the work performed by our company is presented on the site. 
+                            For 14 years on in the construction market we have made happy more than 1000 families
+                        </p>
+                        <div class="pr__info">
+                            <div class="pr__info-item">
+                                <h3 class="title pr__info-title">City:</h3>
+                                <p class="text pr__info-text" id="city"></p>
+                            </div>
+                            <div class="pr__info-item">
+                                <h3 class="title pr__info-title">Apartment area:</h3>
+                                <p class="text pr__info-text" id="area"></p>
+                            </div>
+                            <div class="pr__info-item">
+                                <h3 class="title pr__info-title">Repair time:</h3>
+                                <p class="text pr__info-text" id="time"></p>
+                            </div>
+                            <div class="pr__info-item">
+                                <h3 class="title pr__info-title">Repair Cost:</h3>
+                                <p class="text pr__info-text" id="cost"></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="projects__item-right">
+                        <img src="" alt="Project photo" class="slider-img" id="photo">
+                    </div>
+                </div>
+
+                <!-- Элементы управления -->
+                <div class="slider-arrow">
+                    <img src="img/icons/arrow-left.svg" alt="Previous" class="slider-arrow-left">
+                    <img src="img/icons/arrow-right.svg" alt="Next" class="slider-arrow-right">
+                    <div class="slider-dots">
+                        <span class="slider-dots_item" data-index="0"></span>
+                        <span class="slider-dots_item" data-index="1"></span>
+                        <span class="slider-dots_item" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+
+</html>
